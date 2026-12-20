@@ -10,10 +10,9 @@ signed main() {
     while (_--) {
         int N;
         cin >> N;
-
-        cout << N - 1 << "\n";
-        for (int i = 1; i <= N; ++i) {
-            for (int j = i + 1; j <= N; ++j) {
+        cout << max(0, N - 1) << "\n";
+        for (int d = 1; d < N; ++d) {
+            for (int i = 1; i + d <= N; ++i) {
                 cout << i << " ";
             }
         }
